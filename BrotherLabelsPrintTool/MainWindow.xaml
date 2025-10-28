@@ -1,0 +1,13 @@
+﻿<Window x:Name="mainWindow" x:Class="BrotherLabelsPrintTool.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BrotherLabelsPrintTool"
+        mc:Ignorable="d"
+        Title="Brother_Labels_Print_Tool" Height="600" Width="500">
+    <Grid>
+        <Button x:Name="btnEnd" Content="Konec" HorizontalAlignment="Left" Margin="400,520,0,0" VerticalAlignment="Top" Width="60" Height="25" Click="btnEnd_Click"/>
+
+    </Grid>
+</Window>
